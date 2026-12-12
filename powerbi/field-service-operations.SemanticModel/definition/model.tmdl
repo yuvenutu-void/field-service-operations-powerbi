@@ -1,0 +1,27 @@
+model Model
+	culture: tr-TR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","WorkOrders_Raw","RegionMap","WorkOrders","Disputes","DimRegion","DimTeam","DimPriority","RawRowCount","ServiceTypeMap","DimServiceType","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Disputes
+ref table DimRegion
+ref table DimTeam
+ref table DimPriority
+ref table RawRowCount
+ref table DimServiceType
+ref table WorkOrders
+ref table Date
+ref table _Measures
+
+ref cultureInfo tr-TR
+

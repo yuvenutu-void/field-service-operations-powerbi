@@ -1,0 +1,27 @@
+table RawRowCount
+	lineageTag: 7d7ebd57-334c-4449-aed2-00841dca69af
+
+	column raw_rows
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9ea9d51b-6a42-42b2-9164-ed83ee90fd85
+		summarizeBy: sum
+		sourceColumn: raw_rows
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RawRowCount = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [raw_rows = Int64.Type], {{Table.RowCount(WorkOrders_Raw)}})
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

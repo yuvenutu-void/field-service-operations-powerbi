@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "48be0d4d7af073894f1e",
+  "position": {
+    "x": 795,
+    "y": 195,
+    "z": 4003,
+    "height": 505,
+    "width": 465,
+    "tabOrder": 4003
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Cleaning rules",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Exact duplicate rows removed"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Region and service type standardized with mapping tables"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Missing team code labeled \"Unassigned\""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• Missing or invalid completion dates excluded from on-time metrics"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "• QC scores outside 0–100 set to blank"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

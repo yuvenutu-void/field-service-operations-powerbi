@@ -1,0 +1,208 @@
+table WorkOrders
+	lineageTag: f2d7f4c8-2e66-43f7-8b66-c32da138ef4d
+
+	column order_id
+		dataType: string
+		lineageTag: d9d9643a-22fd-4471-989b-3b3908f50c69
+		summarizeBy: none
+		sourceColumn: order_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 235a738a-cef4-4c64-845d-d4bae7c2d312
+		summarizeBy: none
+		sourceColumn: created_date
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column due_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a3b9efd0-b01a-4b3c-b40a-e02369c5307b
+		summarizeBy: none
+		sourceColumn: due_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column completed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0c21f973-7ae3-48ee-ae37-de95952520dc
+		summarizeBy: none
+		sourceColumn: completed_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column team_code
+		dataType: string
+		isHidden
+		lineageTag: dbe71ab3-5c62-42c3-ad11-ac8d473e3885
+		summarizeBy: none
+		sourceColumn: team_code
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column priority
+		dataType: string
+		isHidden
+		lineageTag: ee8ae3a0-a0f9-4fb8-a079-d1e9953b5863
+		summarizeBy: none
+		sourceColumn: priority
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 75d92a12-f243-4f0f-a989-9a3a3bf1e922
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column rework_flag
+		dataType: string
+		lineageTag: 70a9c271-40f1-4787-b723-c9861b20beb1
+		summarizeBy: none
+		sourceColumn: rework_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column labor_hours
+		dataType: double
+		lineageTag: ab10d4b1-c96e-4257-836c-d8e578395272
+		summarizeBy: sum
+		sourceColumn: labor_hours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column parts_cost
+		dataType: double
+		lineageTag: 182a0f02-4215-4dfd-827d-7f8b02879e8f
+		summarizeBy: sum
+		sourceColumn: parts_cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column region
+		dataType: string
+		isHidden
+		lineageTag: 955135c7-3142-4011-b06e-280d99c7c262
+		summarizeBy: none
+		sourceColumn: region
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column service_type
+		dataType: string
+		isHidden
+		lineageTag: 8044f00c-e394-4940-882f-9677f4d9e3ac
+		summarizeBy: none
+		sourceColumn: service_type
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column quality_issue
+		dataType: string
+		lineageTag: aebb8740-7c68-4b99-be3e-1b8c7182bde7
+		summarizeBy: none
+		sourceColumn: quality_issue
+
+		annotation SummarizationSetBy = Automatic
+
+	column qc_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e7371b2-c076-45de-8176-778580c65948
+		summarizeBy: sum
+		sourceColumn: qc_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_on_time
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1ffa18fd-6bc5-4162-a39c-db042361f1b6
+		summarizeBy: none
+		sourceColumn: is_on_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column qc_band
+		dataType: string
+		lineageTag: eeaeedd8-2bf6-4a27-a083-69e7005b9f35
+		summarizeBy: none
+		sourceColumn: qc_band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition WorkOrders = m
+		mode: import
+		source =
+				let
+				    Source = WorkOrders_Raw,
+				    RemovedDuplicates = Table.Distinct(Source),
+				    BlanksToNull = Table.ReplaceValue(RemovedDuplicates, "", null, Replacer.ReplaceValue,
+				        {"completed_date", "team_code", "qc_score", "rework_flag", "labor_hours", "parts_cost"}),
+				    Typed = Table.TransformColumnTypes(BlanksToNull, {
+				        {"created_date", type date}, {"due_date", type date}, {"completed_date", type date},
+				        {"qc_score", Int64.Type}, {"labor_hours", type number}, {"parts_cost", type number}}, "en-US"),
+				    CleanText = Table.TransformColumns(Typed, {
+				        {"region", each Text.Lower(Text.Trim(_)), type text},
+				        {"service_type", each Text.Lower(Text.Trim(_)), type text}}),
+				    MergedRegion = Table.NestedJoin(CleanText, {"region"}, RegionMap, {"raw_value"}, "RM", JoinKind.LeftOuter),
+				    ExpandedRegion = Table.ExpandTableColumn(MergedRegion, "RM", {"region"}, {"region_std"}),
+				    MergedService = Table.NestedJoin(ExpandedRegion, {"service_type"}, ServiceTypeMap, {"raw_value"}, "SM", JoinKind.LeftOuter),
+				    ExpandedService = Table.ExpandTableColumn(MergedService, "SM", {"service_type"}, {"service_type_std"}),
+				    RemovedRaw = Table.RemoveColumns(ExpandedService, {"region", "service_type"}),
+				    Renamed = Table.RenameColumns(RemovedRaw, {{"region_std", "region"}, {"service_type_std", "service_type"}}),
+				    AddIssue = Table.AddColumn(Renamed, "quality_issue", each
+				        if [status] = "Completed" and [completed_date] = null then "Missing completion date"
+				        else if [completed_date] <> null and [completed_date] < [created_date] then "Completed before created"
+				        else if [qc_score] <> null and ([qc_score] < 0 or [qc_score] > 100) then "QC score out of range"
+				        else if [team_code] = null then "Missing team"
+				        else null, type nullable text),
+				    AddQc = Table.AddColumn(AddIssue, "qc_score_clean", each
+				        if [qc_score] <> null and [qc_score] >= 0 and [qc_score] <= 100 then [qc_score] else null, Int64.Type),
+				    RemovedQc = Table.RemoveColumns(AddQc, {"qc_score"}),
+				    RenamedQc = Table.RenameColumns(RemovedQc, {{"qc_score_clean", "qc_score"}}),
+				    AddOnTime = Table.AddColumn(RenamedQc, "is_on_time", each
+				        if [status] = "Completed" and [completed_date] <> null and [completed_date] >= [created_date]
+				        then [completed_date] <= [due_date] else null, type nullable logical),
+				    AddBand = Table.AddColumn(AddOnTime, "qc_band", each
+				        if [status] <> "Completed" then null
+				        else if [qc_score] = null then "Not inspected"
+				        else if [qc_score] < 75 then "Below 75"
+				        else if [qc_score] < 90 then "75-89"
+				        else "90-100", type nullable text),
+				    TeamFilled = Table.ReplaceValue(AddBand, null, "Unassigned", Replacer.ReplaceValue, {"team_code"})
+				in
+				    TeamFilled
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

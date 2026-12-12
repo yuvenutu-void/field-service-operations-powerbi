@@ -1,0 +1,74 @@
+table Date
+	lineageTag: c5793408-d3b8-4e8d-bdd0-745b1347798e
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: mm/dd/yyyy
+		lineageTag: 578b83a1-0679-4dd8-a447-ff0fe4d90b1f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column Year
+		formatString: 0
+		lineageTag: 728c9e08-8d0e-4c32-98a5-ab8c6e1db800
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		formatString: 0
+		lineageTag: 7e8a8c65-4564-4987-8073-a905ed6e4fb1
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Number]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Year Month'
+		lineageTag: 05c94d04-a89d-45e8-ae4c-8680282ceb38
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year Month]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Start'
+		formatString: mm/dd/yyyy
+		lineageTag: 9d08cf86-4939-4276-870d-5bb00ae6b255
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month Start]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	partition Date = calculated
+		mode: import
+		source =
+				
+				VAR MinDate = MIN(WorkOrders[created_date])
+				VAR MaxDate = MAX(WorkOrders[created_date])
+				RETURN
+				ADDCOLUMNS(
+				    CALENDAR(DATE(YEAR(MinDate), MONTH(MinDate), 1), EOMONTH(MaxDate, 0)),
+				    "Year", YEAR([Date]),
+				    "Month Number", MONTH([Date]),
+				    "Year Month", FORMAT([Date], "yyyy-MM"),
+				    "Month Start", DATE(YEAR([Date]), MONTH([Date]), 1)
+				)
+
+	annotation PBI_Id = 93fc3ad1869b46c08f2f24e212afd83e
+

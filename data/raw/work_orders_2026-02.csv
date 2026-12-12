@@ -1,0 +1,529 @@
+order_id,created_date,due_date,completed_date,region,service_type,team_code,priority,status,qc_score,rework_flag,labor_hours,parts_cost
+WO-107766,2026-02-09,2026-02-14,2026-02-16,East,Preventive Maintenance,T07,Medium,Completed,85,No,2.9,102.04
+WO-107767,2026-02-28,2026-03-02,2026-03-04,South,Repair,T06,High,Completed,,No,3.0,246.66
+WO-107768,2026-02-01,2026-02-11,2026-02-10,Centre,Preventive Maintenance,T13,Low,Completed,71,No,2.3,33.1
+WO-107769,2026-02-06,2026-02-16,2026-02-06,East,Installation,T09,Low,Completed,,No,4.6,688.04
+WO-107770,2026-02-26,2026-02-28,2026-02-27,East ,Repair,T08,High,Completed,83,No,3.2,103.84
+WO-107771,2026-02-07,2026-02-17,2026-02-12,South,Repair,T04,Low,Completed,,No,3.1,375.35
+WO-107772,2026-02-26,2026-03-03,2026-03-05,West,Repair,T11,Medium,Completed,,No,4.2,211.65
+WO-107773,2026-02-22,2026-02-27,2026-02-24,East,Installation,T07,Medium,Completed,,No,5.6,449.81
+WO-107774,2026-02-16,2026-02-21,2026-02-24,East,Preventive Maintenance,T09,Medium,Completed,,No,2.1,114.49
+WO-107775,2026-02-15,2026-02-20,2026-02-16,South,Preventive Maintenance,T04,Medium,Completed,,No,2.7,17.96
+WO-107776,2026-02-14,2026-02-19,2026-02-16,Central,Preventive Maintenance,T13,Medium,Completed,,No,2.9,48.27
+WO-107777,2026-02-08,2026-02-13,2026-02-13,West,Preventive Maintenance,T10,Medium,Completed,,No,2.9,127.94
+WO-107778,2026-02-14,2026-02-19,2026-02-14,North,INSTALLATION,T03,Medium,Completed,83,No,5.7,697.62
+WO-107779,2026-02-01,2026-02-11,2026-02-08,East,Inspection,T08,Low,Completed,,No,1.8,131.63
+WO-107780,2026-02-08,2026-02-13,2026-02-12,Central,Preventive Maintenance,T15,Medium,Completed,,No,1.9,107.21
+WO-108251,2026-02-19,2026-03-01,2026-02-24,Central,Inspection,T15,Low,Completed,83,No,1.8,59.5
+WO-107781,2026-02-04,2026-02-09,2026-02-06,East,Preventive Maintenance,T08,Medium,Completed,,No,2.8,86.93
+WO-107782,2026-02-17,2026-02-19,2026-02-19,West,Installation,T10,High,Completed,,No,4.6,216.13
+WO-107783,2026-02-12,2026-02-17,2026-02-20,Central,Repair,T14,Medium,Completed,95,No,2.5,208.3
+WO-107784,2026-02-15,2026-02-17,2026-02-17,West,Preventive Maintenance,T12,High,Completed,,No,2.8,77.37
+WO-107785,2026-02-26,2026-02-28,2026-02-28,East,Preventive Maintenance,T07,High,Completed,,No,3.1,38.96
+WO-107786,2026-02-11,2026-02-13,2026-02-13,East,Repair,T07,High,Completed,92,No,4.2,296.17
+WO-107787,2026-02-13,2026-02-15,2026-02-14,Central,Repair,T13,High,Completed,79,Yes,4.4,317.69
+WO-107788,2026-02-05,2026-02-10,2026-02-09,South,Inspection,T05,Medium,Completed,,No,1.2,102.31
+WO-107789,2026-02-04,2026-02-09,2026-02-04,East,Repair,T08,Medium,Completed,98,No,3.1,293.49
+WO-107790,2026-02-09,2026-02-11,2026-02-11,Central,PREVENTIVE MAINTENANCE,T13,High,Completed,,No,2.4,42.35
+WO-107791,2026-02-28,2026-03-05,2026-03-05,NORTH,Repair,T01,Medium,Completed,,No,4.0,48.57
+WO-107792,2026-02-21,2026-02-26,2026-02-28,North,Inspection,T02,Medium,Completed,,No,1.6,100.2
+WO-107793,2026-02-26,2026-02-28,2026-02-27,East,Repair,T09,High,Completed,,No,4.9,283.69
+WO-107794,2026-02-03,2026-02-08,2026-02-06,South,PREVENTIVE MAINTENANCE,T06,Medium,Completed,,No,3.2,34.35
+WO-107795,2026-02-10,2026-02-15,2026-02-12,North,Installation,T03,Medium,Completed,79,No,3.6,572.04
+WO-107796,2026-02-09,2026-02-19,2026-02-10,South,Installation,T04,Low,Completed,90,No,5.1,839.53
+WO-107797,2026-02-06,2026-02-11,2026-02-12,South,Preventive Maintenance,T04,Medium,Completed,,No,2.7,75.81
+WO-107798,2026-02-28,2026-03-05,2026-03-03,East,Preventive Maintenance,T09,Medium,Completed,,No,2.3,54.09
+WO-107799,2026-02-28,2026-03-05,2026-03-03,West,Installation,T12,Medium,Completed,,No,4.4,813.78
+WO-107800,2026-02-02,2026-02-07,2026-02-04,Central,Preventive Maintenance,T13,Medium,Completed,,No,2.2,106.74
+WO-107801,2026-02-04,2026-02-09,2026-02-06,Central,Installation,T15,Medium,Completed,,No,4.1,380.86
+WO-107802,2026-02-15,2026-02-25,2026-03-01,North,Preventive Maintenance,T02,Low,Completed,,No,2.5,115.66
+WO-107803,2026-02-17,2026-02-22,2026-02-18,Eastern,Installation,T08,Medium,Completed,96,No,5.3,418.52
+WO-107804,2026-02-18,2026-02-23,2026-02-19,North,Repair,T03,Medium,Completed,76,No,3.7,100.76
+WO-107805,2026-02-06,2026-02-08,2026-02-10,North,Preventive Maintenance,T03,High,Completed,80,No,2.2,142.95
+WO-107806,2026-02-23,2026-02-28,2026-02-24,North,Preventive Maintenance,T02,Medium,Completed,,No,3.0,84.23
+WO-107807,2026-02-28,2026-03-02,2026-03-03,East,Installation,T08,High,Completed,100,No,5.9,619.73
+WO-107808,2026-02-02,2026-02-04,2026-02-08,Central,Repair,T15,High,Completed,96,No,3.9,351.64
+WO-107809,2026-02-22,2026-02-24,2026-02-22,South,Preventive Maintenance,T05,High,Completed,90,No,1.9,47.64
+WO-107810,2026-02-13,2026-02-15,2026-02-14,South,Installation,T06,High,Completed,,No,5.7,388.39
+WO-107811,2026-02-22,2026-02-27,2026-02-27,Central,Repair,T13,Medium,Completed,100,No,3.5,303.23
+WO-107812,2026-02-24,2026-02-26,2026-02-24,East,Repair,T08,High,Completed,,No,2.5,103.83
+WO-107813,2026-02-23,2026-02-28,2026-02-28,South,Repair,T05,Medium,Completed,94,No,4.5,90.23
+WO-107814,2026-02-05,2026-02-07,2026-02-06,East,Repiar,T09,High,Completed,,No,4.6,243.19
+WO-107815,2026-02-23,2026-02-28,2026-02-24,Central,Installation,T15,Medium,Completed,,No,4.5,396.58
+WO-107816,2026-02-12,2026-02-22,2026-02-15,Central,Preventive Maintenance,T15,Low,Completed,94,No,2.8,115.79
+WO-107817,2026-02-10,2026-02-20,2026-02-13,North,Repair,T03,Low,Completed,79,No,3.3,343.33
+WO-107818,2026-02-26,2026-03-03,2026-02-28,West,Repiar,T11,Medium,Completed,,Yes,3.6,171.55
+WO-107819,2026-02-06,2026-02-11,2026-02-08,West,Repair,T10,Medium,Completed,93,No,3.6,211.78
+WO-107820,2026-02-22,2026-02-27,2026-02-23,East,Installation,T09,Medium,Completed,95,No,2.4,250.5
+WO-107821,2026-02-06,2026-02-08,,West,Preventive Maintenance,T12,High,Cancelled,,,,
+WO-107822,2026-02-27,2026-03-04,2026-03-02,North,Inspection,T03,Medium,Completed,90,No,2.4,92.26
+WO-107823,2026-02-15,2026-02-25,2026-02-26,South,Preventative Maintenance,T06,Low,Completed,91,No,2.4,64.87
+WO-107824,2026-02-26,2026-03-08,2026-03-02,North,Installation,T01,Low,Completed,93,No,5.8,144.12
+WO-107825,2026-02-25,2026-03-02,2026-02-28,Central,Repair,T14,Medium,Completed,,No,2.9,378.29
+WO-107826,2026-02-10,2026-02-20,2026-02-21,West,Repair,T11,Low,Completed,,No,3.9,161.68
+WO-107827,2026-02-20,2026-03-02,,North,PREVENTIVE MAINTENANCE,T01,Low,Completed,,No,1.9,144.2
+WO-107828,2026-02-09,2026-02-19,2026-02-13,EAST,Preventive Maintenance,T08,Low,Completed,,No,3.0,98.24
+WO-107829,2026-02-02,2026-02-07,2026-02-02,South,Repairs,T06,Medium,Completed,,No,4.1,73.17
+WO-107830,2026-02-09,2026-02-14,2026-02-15,South,Repair,T04,Medium,Completed,94,No,3.8,59.27
+WO-107831,2026-02-01,2026-02-06,2026-02-05,North,PREVENTIVE MAINTENANCE,T03,Medium,Completed,,No,2.4,25.21
+WO-107832,2026-02-27,2026-03-09,2026-02-28,West,Inspection ,T11,Low,Completed,,No,1.6,128.14
+WO-107833,2026-02-02,2026-02-12,2026-02-10,North,Inspection,T02,Low,Completed,,No,1.8,120.78
+WO-107834,2026-02-14,2026-02-19,2026-02-20,North,Preventive Maintenance,T02,Medium,Completed,82,No,2.6,38.82
+WO-107835,2026-02-23,2026-02-25,2026-02-27,West,Repair,T10,High,Completed,79,No,3.2,298.2
+WO-107836,2026-02-21,2026-02-26,2026-02-27,East,Installation,T07,Medium,Completed,,No,3.4,397.14
+WO-107837,2026-02-18,2026-02-23,2026-02-19,East,Installation ,T09,Medium,Completed,,No,3.5,699.06
+WO-107838,2026-02-18,2026-02-23,2026-02-19,CENTRAL,Preventive Maintenance,T15,Medium,Completed,,No,2.7,75.92
+WO-107839,2026-02-04,2026-02-09,2026-02-05,South,Installation,T05,Medium,Completed,,No,4.4,778.18
+WO-107840,2026-02-19,2026-02-24,2026-02-20,South,Inspection,T05,Medium,Completed,80,No,1.3,134.04
+WO-107841,2026-02-20,2026-02-25,2026-02-23,South,Preventive Maintenance,T06,Medium,Completed,,No,3.1,8.98
+WO-107842,2026-02-17,2026-02-27,2026-02-28,North,Repair,T02,Low,Completed,,No,3.0,345.23
+WO-107843,2026-02-12,2026-02-14,2026-02-13,South,Repair,T04,High,Completed,,No,3.0,237.24
+WO-107844,2026-02-02,2026-02-07,2026-02-03,North,Preventive Maintenance,T03,Medium,Completed,,No,1.4,112.88
+WO-107845,2026-02-12,2026-02-22,2026-02-13,Central,Preventive Maintenance,T13,Low,Completed,,No,2.3,128.44
+WO-107846,2026-02-07,2026-02-17,2026-02-21,North,Preventive Maintenance,T01,Low,Completed,,No,2.9,28.67
+WO-107847,2026-02-04,2026-02-09,,Central,Inspection,T13,Medium,Cancelled,,,,
+WO-107848,2026-02-25,2026-02-27,2026-02-27,East,Inspection,T09,High,Completed,,No,1.7,135.61
+WO-107849,2026-02-16,2026-02-18,2026-02-21,North,Repair,T03,High,Completed,81,No,4.3,101.61
+WO-107850,2026-02-06,2026-02-16,2026-02-09,West,Repairs,T12,Low,Completed,,No,3.2,166.57
+WO-107851,2026-02-05,2026-02-15,2026-02-06,Western,Installation,T10,Low,Completed,,No,3.9,706.28
+WO-107852,2026-02-10,2026-02-20,2026-02-20,South,Repair,T04,Low,Completed,,No,3.1,175.4
+WO-107853,2026-02-15,2026-02-20,2026-02-23,South Region,Preventive Maintenance,T05,Medium,Completed,96,No,2.9,37.96
+WO-107854,2026-02-12,2026-02-17,2026-02-16,South,Preventive Maintenance,T04,Medium,Completed,99,No,2.3,57.54
+WO-107855,2026-02-16,2026-02-18,2026-02-22,Central,Pm Visit,T14,High,Completed,,No,3.6,158.95
+WO-107856,2026-02-23,2026-02-28,2026-02-27,North,Installation,T01,Medium,Completed,,No,5.6,522.61
+WO-107857,2026-02-19,2026-03-01,2026-03-04,North,Preventive Maintenance,T03,Low,Completed,,No,2.5,112.14
+WO-107858,2026-02-23,2026-02-28,2026-02-28,North,Preventive Maintenance,T02,Medium,Completed,,No,2.7,125.38
+WO-107859,2026-02-19,2026-03-01,2026-03-02,South,Preventive Maintenance,T04,Low,Completed,,No,3.0,33.77
+WO-107860,2026-02-22,2026-02-24,2026-02-23,Central,Inspection,T15,High,Completed,,No,0.8,79.04
+WO-107861,2026-02-26,2026-03-03,2026-02-27,North,Installation ,T02,Medium,Completed,,No,5.2,646.94
+WO-107862,2026-02-14,2026-02-19,2026-02-20,North,Repair,T03,Medium,Completed,,No,2.6,398.04
+WO-107863,2026-02-26,2026-03-08,2026-03-09,North,Preventive Maintenance,T02,Low,Completed,,No,2.9,124.64
+WO-107864,2026-02-22,2026-02-27,2026-03-02,North,Installation,T02,Medium,Completed,76,No,7.9,171.6
+WO-107865,2026-02-07,2026-02-09,2026-02-10,Central,Installation,T14,High,Completed,,No,5.5,270.04
+WO-107866,2026-02-21,2026-03-03,2026-03-10,East,Preventive Maintenance,T08,Low,Completed,,No,3.8,34.94
+WO-107867,2026-02-15,2026-02-25,2026-02-20,East,Installation,T07,Low,Completed,,No,6.8,521.11
+WO-107868,2026-02-04,2026-02-09,2026-02-04,North,Installation,T03,Medium,Completed,,No,4.9,439.28
+WO-107869,2026-02-05,2026-02-15,2026-02-18,South,Inspection,T05,Low,Completed,,No,1.3,50.69
+WO-107870,2026-02-01,2026-02-11,2026-02-02,North,Installation,T01,Low,Completed,,No,4.8,206.27
+WO-107871,2026-02-05,2026-02-10,2026-02-09,West,Preventive Maintenance,T10,Medium,Completed,,No,2.5,52.44
+WO-107872,2026-02-07,2026-02-09,2026-02-09,North,Installation,T01,High,Completed,,No,7.1,713.29
+WO-107873,2026-02-12,2026-02-17,2026-02-12,Central,Repair,T13,Medium,Completed,,No,3.8,167.54
+WO-107874,2026-02-07,2026-02-17,2026-02-15,East,Repair,T07,Low,Completed,83,No,5.1,123.76
+WO-107875,2026-02-05,2026-02-10,2026-02-09,West,Installation,T12,Medium,Completed,89,No,6.4,141.25
+WO-107876,2026-02-05,2026-02-15,2026-02-09,North,Preventive Maintenance,T02,Low,Completed,,No,2.0,139.66
+WO-107877,2026-02-16,2026-02-21,2026-02-19,South,Inspection,T04,Medium,Completed,93,No,1.0,115.52
+WO-107878,2026-02-04,2026-02-09,2026-02-08,North,Installation,T02,Medium,Completed,,No,5.5,468.2
+WO-107879,2026-02-02,2026-02-04,2026-02-02,North,Repair,T02,High,Completed,80,No,3.2,71.98
+WO-107880,2026-02-08,2026-02-10,2026-02-08,Central,Inspection,T13,High,Completed,96,No,1.4,143.43
+WO-107881,2026-02-12,2026-02-17,2026-02-15,West,Inspection,T10,Medium,Completed,,No,2.5,42.16
+WO-107882,2026-02-10,2026-02-20,2026-02-15,West,Installation,T10,Low,Completed,,Yes,5.4,583.12
+WO-107883,2026-02-18,2026-02-28,2026-02-23,Central,Repair,T14,Low,Completed,,No,2.5,69.68
+WO-107884,2026-02-08,2026-02-18,2026-02-19,Central,Preventive Maintenance,T13,Low,Completed,,No,3.3,43.36
+WO-107885,2026-02-01,2026-02-03,2026-02-02,North,Repair,T03,High,Completed,95,No,2.9,360.41
+WO-107886,2026-02-08,2026-02-18,2026-02-16,North,Installation,T01,Low,Completed,76,No,4.1,746.15
+WO-107887,2026-02-18,2026-02-23,2026-02-20,North,Preventive Maintenance,T02,Medium,Completed,84,No,2.2,115.72
+WO-107888,2026-02-14,2026-02-19,2026-02-17,West,Inspection,T10,Medium,Completed,,No,1.6,63.63
+WO-107889,2026-02-22,2026-02-24,2026-02-23,South,Preventive Maintenance,T05,High,Completed,99,No,2.5,77.2
+WO-107890,2026-02-14,2026-02-16,2026-02-15,East,Preventive Maintenance,T09,High,Completed,,No,1.9,86.82
+WO-107891,2026-02-13,2026-02-15,2026-02-14,North,Installation,T01,High,Completed,,No,4.2,268.96
+WO-107892,2026-02-03,2026-02-13,2026-02-12,South,Installation,T04,Low,Completed,84,No,5.4,104.17
+WO-107893,2026-02-27,2026-03-04,2026-03-02,West,Repair,,Medium,Completed,78,No,1.4,20.79
+WO-107894,2026-02-08,2026-02-10,2026-02-14,West,Installation,T12,High,Completed,94,No,5.7,525.68
+WO-107895,2026-02-22,2026-03-04,2026-02-26,Central,Pm Visit,T15,Low,Completed,,No,1.9,149.86
+WO-107896,2026-02-04,2026-02-14,2026-02-17,East,REPAIR,T07,Low,Completed,92,No,3.4,58.63
+WO-107897,2026-02-11,2026-02-16,2026-02-14,East,REPAIR,T07,Medium,Completed,,No,3.0,155.91
+WO-107898,2026-02-23,2026-02-28,2026-02-25,West,REPAIR,T10,Medium,Completed,85,No,2.6,304.0
+WO-107899,2026-02-26,2026-03-08,2026-03-01,CENTRAL,Inspection ,T15,Low,Completed,100,No,1.3,54.06
+WO-107900,2026-02-13,2026-02-18,2026-02-16,South,Repair,T06,Medium,Completed,79,No,3.3,114.88
+WO-107901,2026-02-10,2026-02-15,2026-02-16,West,Preventive Maintenance,T10,Medium,Completed,74,No,2.2,135.35
+WO-107902,2026-02-01,2026-02-06,2026-02-02,South,Installation,T06,Medium,Completed,95,No,3.4,85.07
+WO-107903,2026-02-24,2026-03-06,2026-02-24,South,Preventive Maintenance,T05,Low,Completed,,No,1.3,94.48
+WO-107904,2026-02-12,2026-02-14,2026-02-15,North,Installation,T01,High,Completed,82,No,2.8,461.49
+WO-107905,2026-02-09,2026-02-19,2026-02-15,South,Repair ,T06,Low,Completed,,No,4.8,43.85
+WO-107906,2026-02-14,2026-02-19,2026-02-15,East,Installation,T08,Medium,Completed,,No,5.5,207.24
+WO-107907,2026-02-01,2026-02-06,2026-02-03,North,Repair,T03,Medium,Completed,,No,4.6,71.94
+WO-107908,2026-02-27,2026-03-09,2026-03-03,West,Repair,T11,Low,Completed,,No,2.5,180.39
+WO-107909,2026-02-24,2026-02-26,2026-02-26,North,Preventive Maintenance,T02,High,Completed,,No,2.2,151.6
+WO-107910,2026-02-21,2026-02-23,2026-02-24,North,Preventive Maintenance,T03,High,Completed,,No,2.4,14.33
+WO-107911,2026-02-04,2026-02-06,2026-02-05,West,Preventive Maintenance,T11,High,Completed,,No,2.0,40.76
+WO-107912,2026-02-21,2026-03-03,2026-02-26,West,Installation,T10,Low,Completed,,No,5.6,465.08
+WO-107913,2026-02-11,2026-02-21,2026-02-22,Central,Repair,T14,Low,Completed,,No,3.9,23.09
+WO-107914,2026-02-22,2026-02-27,2026-02-24,West,Repair,T11,Medium,Completed,,No,4.9,346.51
+WO-107915,2026-02-04,2026-02-06,2026-02-13,East,Repair,T08,High,Completed,80,No,4.7,264.29
+WO-107916,2026-02-23,2026-02-28,2026-02-27,East,Repair,T08,Medium,Completed,,No,3.4,214.26
+WO-107917,2026-02-26,2026-02-28,2026-03-01,South,Inspection,T06,High,Completed,,No,2.0,131.81
+WO-107918,2026-02-03,2026-02-13,2026-02-11,West,Installation,T11,Low,Completed,,No,4.1,750.06
+WO-107919,2026-02-15,2026-02-20,2026-02-18,South,Preventive Maintenance,T04,Medium,Completed,,No,2.3,53.84
+WO-107920,2026-02-24,2026-03-01,2026-02-25,West,Preventive Maintenance,T10,Medium,Completed,82,No,2.3,117.73
+WO-107921,2026-02-21,2026-02-26,2026-02-26,Central,Installation,T15,Medium,Completed,100,No,6.8,430.66
+WO-107922,2026-02-06,2026-02-11,2026-02-08,Central,Installation,T13,Medium,Completed,,No,4.3,616.47
+WO-107923,2026-02-04,2026-02-09,2026-02-09,West,Repair,T12,Medium,Completed,87,No,3.7,75.33
+WO-107924,2026-02-18,2026-02-28,2026-02-20,North,Repair,T01,Low,Completed,,No,3.1,199.99
+WO-107925,2026-02-05,2026-02-15,2026-02-10,West,Installation,T12,Low,Completed,87,No,4.9,608.08
+WO-107926,2026-02-09,2026-02-19,2026-02-17,West,Repair,T12,Low,Completed,,No,2.1,105.71
+WO-107927,2026-02-10,2026-02-20,2026-02-23,North,Repair,T02,Low,Completed,91,No,4.6,234.75
+WO-107928,2026-02-26,2026-03-08,2026-02-26,WEST,Preventative Maintenance,T10,Low,Completed,,No,0.6,114.76
+WO-107929,2026-02-26,2026-03-03,2026-03-01,South,Repair,T06,Medium,Completed,,No,3.1,20.11
+WO-107930,2026-02-14,2026-02-19,2026-02-17,North,Inspection,T03,Medium,Completed,98,No,1.4,115.57
+WO-107931,2026-02-11,2026-02-16,2026-02-14,East ,Preventive Maintenance,T08,Medium,Completed,,Yes,2.2,21.65
+WO-107932,2026-02-02,2026-02-12,2026-02-02,Central,Installation,T13,Low,Completed,,No,7.4,664.77
+WO-107933,2026-02-15,2026-02-17,2026-02-17,North,Repair,T01,High,Completed,,No,2.5,225.32
+WO-107934,2026-02-09,2026-02-14,2026-02-12,South,Repair,T06,Medium,Completed,83,No,3.8,157.45
+WO-107935,2026-02-20,2026-02-25,2026-02-20,West,Repair,T10,Medium,Completed,,No,3.0,262.75
+WO-107936,2026-02-25,2026-02-27,2026-03-01,North,Preventive Maintenance,T03,High,Completed,,No,2.3,119.22
+WO-107937,2026-02-19,2026-02-21,2026-02-20,West,Preventive Maintenance,T12,High,Completed,,No,2.9,83.62
+WO-107938,2026-02-06,2026-02-16,2026-02-14,Central,Repair,T15,Low,Completed,84,No,2.4,162.11
+WO-107939,2026-02-05,2026-02-10,2026-02-08,East,Preventive Maintenance,T07,Medium,Completed,,No,2.6,157.88
+WO-107940,2026-02-07,2026-02-17,2026-02-08,South,Repair,T04,Low,Completed,96,No,3.7,71.34
+WO-107941,2026-02-16,2026-02-26,2026-02-26,West,Repair,T10,Low,Completed,,No,4.6,379.35
+WO-107942,2026-02-05,2026-02-10,2026-02-10,South,Inspection,T06,Medium,Completed,89,No,2.1,76.45
+WO-107943,2026-02-15,2026-02-17,2026-02-15,East,Preventive Maintenance,T09,High,Completed,,Yes,1.2,94.26
+WO-107944,2026-02-09,2026-02-14,2026-02-16,West,Repair,T10,Medium,Completed,,No,2.5,117.69
+WO-107945,2026-02-18,2026-02-23,2026-02-19,North,Installation,T01,Medium,Completed,,No,5.6,314.41
+WO-107946,2026-02-18,2026-02-20,,West,INSTALLATION,T12,High,Cancelled,,,,
+WO-107947,2026-02-01,2026-02-06,2026-02-03,Central,Installation,T14,Medium,Completed,87,No,5.6,649.06
+WO-107948,2026-02-27,2026-03-04,,Central,Preventive Maintenance,T15,Medium,Cancelled,,,,
+WO-107949,2026-02-22,2026-02-27,2026-02-25,West,Repair,T12,Medium,Completed,,No,4.0,262.54
+WO-107950,2026-02-11,2026-02-13,2026-02-11,North,Inspection,T03,High,Completed,,No,1.4,151.71
+WO-107951,2026-02-07,2026-02-17,2026-02-10,Central,Preventive Maintenance,T13,Low,Completed,,No,1.6,141.06
+WO-107952,2026-02-24,2026-03-06,2026-02-26,EAST,Installation,T09,Low,Completed,,No,4.8,161.85
+WO-107953,2026-02-01,2026-02-06,2026-02-03,East,Inspection,T09,Medium,Completed,97,No,1.8,105.26
+WO-107954,2026-02-07,2026-02-12,2026-02-10,West,Preventive Maintenance,T12,Medium,Completed,77,No,2.2,19.05
+WO-107955,2026-02-17,2026-02-19,2026-02-19,East,Preventive Maintenance,T09,High,Completed,96,No,2.6,148.28
+WO-107956,2026-02-16,2026-02-26,2026-02-19,North Region,Installation,T03,Low,Completed,95,No,4.7,102.23
+WO-107957,2026-02-09,2026-02-19,2026-02-13,Central,Repair,T13,Low,Completed,110,No,3.6,160.42
+WO-107958,2026-02-05,2026-02-07,2026-02-07,North,Installation,T03,High,Completed,88,No,4.5,803.1
+WO-107959,2026-02-14,2026-02-24,2026-02-18,South,Preventive Maintenance,T06,Low,Completed,,No,2.5,130.61
+WO-107960,2026-02-18,2026-02-23,2026-02-19,South,Installation,T04,Medium,Completed,75,No,5.5,850.76
+WO-107961,2026-02-09,2026-02-14,2026-02-10,South,Installation,T06,Medium,Completed,,No,6.3,257.53
+WO-107962,2026-02-05,2026-02-15,2026-02-06,West,Installation,T10,Low,Completed,,No,3.8,480.67
+WO-107963,2026-02-08,2026-02-18,2026-02-19,West,Repair,T11,Low,Completed,80,No,5.3,246.51
+WO-107964,2026-02-03,2026-02-05,2026-02-05,CENTRAL,Repiar,T14,High,Completed,88,No,3.4,282.82
+WO-107965,2026-02-25,2026-03-07,2026-02-28,North,Repair,T01,Low,Completed,,No,2.9,69.35
+WO-107966,2026-02-24,2026-03-01,2026-02-27,North,Repair,T01,Medium,Completed,,No,5.8,122.43
+WO-107967,2026-02-02,2026-02-12,2026-02-11,North,Repair,T02,Low,Completed,,No,2.8,380.71
+WO-107968,2026-02-23,2026-02-28,2026-02-26,South,Installation,T05,Medium,Completed,,No,5.8,717.01
+WO-107969,2026-02-07,2026-02-17,2026-02-08,West,Repair,,Low,Completed,,No,3.7,398.33
+WO-107970,2026-02-04,2026-02-14,2026-02-04,East,Installation,T09,Low,Completed,,No,4.5,173.0
+WO-107971,2026-02-25,2026-03-02,2026-02-25,SOUTH,Repair,,Medium,Completed,94,No,2.3,277.63
+WO-107972,2026-02-01,2026-02-03,2026-02-03,North,Installation,T02,High,Completed,,No,4.7,86.15
+WO-107973,2026-02-27,2026-03-04,2026-03-03,North,Install,T02,Medium,Completed,,No,4.1,844.57
+WO-107974,2026-02-27,2026-03-09,2026-03-16,East,Installation,T09,Low,Completed,83,No,6.3,686.19
+WO-107975,2026-02-04,2026-02-06,2026-02-13,West,Repair,T12,High,Completed,,No,4.4,104.02
+WO-107976,2026-02-13,2026-02-23,2026-02-14,North,Repair,T02,Low,Completed,68,No,3.7,278.14
+WO-107977,2026-02-07,2026-02-09,2026-02-10,South,Repair,T04,High,Completed,,No,4.6,331.33
+WO-107978,2026-02-28,2026-03-05,2026-03-03,East,Repair,T09,Medium,Completed,93,No,3.0,273.45
+WO-107979,2026-02-13,2026-02-18,2026-02-13,East,Inspection,T08,Medium,Completed,,No,2.5,99.53
+WO-107980,2026-02-20,2026-03-02,2026-02-21,North,Repair,T01,Low,Completed,,No,3.6,397.22
+WO-107981,2026-02-22,2026-02-27,2026-02-23,North,Installation,T01,Medium,Completed,98,Yes,3.7,366.49
+WO-107982,2026-02-07,2026-02-12,2026-02-08,SOUTH,Repair,T06,Medium,Completed,,No,3.6,345.8
+WO-107983,2026-02-24,2026-02-26,2026-02-26,South,Inspection,T06,High,Completed,,No,1.6,116.34
+WO-107984,2026-02-22,2026-02-27,2026-02-28,Central,Preventive Maintenance,T13,Medium,Completed,,No,3.0,38.54
+WO-107985,2026-02-22,2026-02-24,2026-02-23,East,Repair,T07,High,Completed,,No,2.8,253.44
+WO-107986,2026-02-12,2026-02-22,2026-02-12,East,Pm Visit,T07,Low,Completed,,No,2.9,34.08
+WO-107987,2026-02-28,2026-03-05,2026-03-01,Central,Preventive Maintenance,T13,Medium,Completed,,No,1.9,140.56
+WO-107988,2026-02-24,2026-03-06,2026-03-07,South,Preventive Maintenance,T05,Low,Completed,100,No,1.8,83.66
+WO-107989,2026-02-02,2026-02-12,2026-02-14,North,INSPECTION,T01,Low,Completed,,No,1.2,98.53
+WO-107990,2026-02-28,2026-03-10,2026-03-04,South,Repair,T05,Low,Completed,,No,3.5,166.47
+WO-107991,2026-02-15,2026-02-20,2026-02-17,East,Repair,T09,Medium,Completed,,No,5.6,199.27
+WO-107992,2026-02-10,2026-02-20,2026-02-11,North,Preventive Maintenance,T03,Low,Completed,,No,4.0,107.83
+WO-107993,2026-02-17,2026-02-22,,South,Preventive Maintenance,T04,Medium,Cancelled,,,,
+WO-107994,2026-02-05,2026-02-10,2026-02-10,Central,Inspection,T14,Medium,Completed,,No,1.3,39.76
+WO-107995,2026-02-21,2026-02-23,2026-02-25,East,Installation,T07,High,Completed,100,No,6.9,723.71
+WO-107996,2026-02-18,2026-02-23,2026-02-22,East,Installation,T09,Medium,Completed,96,No,5.5,78.38
+WO-107997,2026-02-19,2026-02-24,2026-02-25,WEST,Repair,T10,Medium,Completed,,No,3.2,324.56
+WO-107998,2026-02-23,2026-03-05,2026-03-03,West,Repair,T10,Low,Completed,,No,3.5,189.93
+WO-107999,2026-02-24,2026-03-06,2026-02-25,West,REPAIR,T12,Low,Completed,,No,3.2,172.35
+WO-108000,2026-02-07,2026-02-12,2026-02-12,West,Repair,T11,Medium,Completed,,No,1.7,251.5
+WO-108001,2026-02-23,2026-02-28,2026-02-25,East,Installation,T08,Medium,Completed,73,Yes,3.1,435.62
+WO-108002,2026-02-19,2026-03-01,2026-02-24,South ,Repair,T05,Low,Completed,,No,2.1,256.91
+WO-108003,2026-02-26,2026-03-08,2026-03-07,West,Repair,T12,Low,Completed,,No,2.5,330.18
+WO-108004,2026-02-28,2026-03-02,,East,Repair,T07,High,Cancelled,,,,
+WO-108005,2026-02-15,2026-02-20,,Central,Installation,T15,Medium,Cancelled,,,,
+WO-108006,2026-02-06,2026-02-11,2026-02-12,North,Repair,T02,Medium,Completed,,No,4.4,260.74
+WO-108007,2026-02-24,2026-03-06,2026-03-04,West,Repair,T10,Low,Completed,,No,3.6,353.96
+WO-108008,2026-02-23,2026-02-25,2026-02-23,East,Repair,T08,High,Completed,82,No,2.8,260.22
+WO-108009,2026-02-18,2026-02-23,2026-02-24,East,Preventive Maintenance,T08,Medium,Completed,,No,3.1,101.18
+WO-108010,2026-02-16,2026-02-26,2026-03-05,North,Inspection ,T02,Low,Completed,999,No,1.3,53.26
+WO-108011,2026-02-18,2026-02-23,2026-02-23,West,Inspection,T12,Medium,Completed,,No,1.2,133.15
+WO-108012,2026-02-24,2026-03-06,2026-03-01,West,Inspection,T10,Low,Completed,66,No,1.3,61.58
+WO-108013,2026-02-23,2026-02-28,2026-02-24,East,Repair,T07,Medium,Completed,,No,3.9,277.82
+WO-108014,2026-02-18,2026-02-20,2026-02-19,East,Repair,T07,High,Completed,91,No,3.6,160.96
+WO-108015,2026-02-02,2026-02-07,2026-02-03,South,Preventive Maintenance,T06,Medium,Completed,,No,2.8,90.98
+WO-108016,2026-02-25,2026-03-07,2026-03-05,East,Repair,T08,Low,Completed,,No,3.4,171.63
+WO-108017,2026-02-21,2026-02-26,2026-02-21,South,Repair,T06,Medium,Completed,,No,2.6,42.51
+WO-108018,2026-02-23,2026-02-28,2026-02-23,South,Preventive Maintenance,T05,Medium,Completed,,No,2.9,124.8
+WO-108019,2026-02-03,2026-02-05,2026-02-04,Central,Repair,T13,High,Completed,,No,3.7,155.79
+WO-108020,2026-02-20,2026-03-02,2026-03-09,Central,Repair,T14,Low,Completed,79,No,4.1,264.79
+WO-108021,2026-02-13,2026-02-23,2026-02-23,South,Preventive Maintenance,T06,Low,Completed,95,No,2.5,76.1
+WO-108022,2026-02-22,2026-02-27,2026-02-23,Central,Installation,T15,Medium,Completed,83,No,3.7,762.04
+WO-108023,2026-02-11,2026-02-16,2026-02-20,Central,Inspection,T13,Medium,Completed,,No,1.3,68.68
+WO-108024,2026-02-16,2026-02-21,2026-02-23,South,Inspection,T04,Medium,Completed,,No,1.0,84.97
+WO-108025,2026-02-09,2026-02-11,2026-02-09,Central,Installation,T15,High,Completed,,No,4.6,515.61
+WO-108026,2026-02-10,2026-02-12,2026-02-16,North,Repair,T01,High,Completed,,No,3.8,37.04
+WO-108027,2026-02-26,2026-03-03,2026-03-10,Central,Installation,T14,Medium,Completed,,No,4.3,759.28
+WO-108028,2026-02-20,2026-02-25,2026-02-24,East,Repair,T08,Medium,Completed,86,No,2.8,169.96
+WO-108029,2026-02-14,2026-02-24,2026-02-22,North,Inspection,T02,Low,Completed,,No,2.1,19.35
+WO-108030,2026-02-04,2026-02-14,2026-02-09,Central,Preventive Maintenance,T15,Low,Completed,91,No,2.8,86.14
+WO-108031,2026-02-23,2026-02-25,,North Region,Preventive Maintenance,T02,High,Cancelled,,,,
+WO-108032,2026-02-26,2026-03-08,2026-03-02,West,Inspection,T10,Low,Completed,,No,2.0,87.53
+WO-108033,2026-02-12,2026-02-17,2026-02-19,West,Preventive Maintenance,T11,Medium,Completed,,No,2.1,15.87
+WO-108034,2026-02-24,2026-03-01,2026-03-01,North,Repair,T03,Medium,Completed,,No,4.1,238.41
+WO-108035,2026-02-27,2026-03-04,2026-03-01,South,Repair,T06,Medium,Completed,93,No,4.3,257.88
+WO-108036,2026-02-10,2026-02-12,2026-02-12,South,Repair,T06,High,Completed,,No,3.3,169.61
+WO-108037,2026-02-03,2026-02-13,2026-02-14,South,Repair,T04,Low,Completed,,No,3.2,278.66
+WO-108038,2026-02-22,2026-03-04,2026-02-22,East,Repair,T08,Low,Completed,,No,1.3,153.28
+WO-108039,2026-02-16,2026-02-21,2026-02-19,Central,Inspection,T15,Medium,Completed,,No,1.3,132.69
+WO-108040,2026-02-06,2026-02-11,2026-02-08,South,Repair,T04,Medium,Completed,,No,3.5,238.71
+WO-108041,2026-02-09,2026-02-14,2026-02-18,East,Inspection,T09,Medium,Completed,,No,1.2,72.77
+WO-108042,2026-02-10,2026-02-15,2026-02-13,West,Installation,T10,Medium,Completed,,No,5.0,712.48
+WO-108043,2026-02-11,2026-02-21,2026-02-14,North,Repair,T02,Low,Completed,,No,4.6,31.67
+WO-108044,2026-02-23,2026-02-28,2026-03-02,West,Inspection,T12,Medium,Completed,100,No,1.5,130.79
+WO-108045,2026-02-08,2026-02-13,2026-02-12,West,Preventive Maintenance,T10,Medium,Completed,,No,2.9,130.77
+WO-108046,2026-02-05,2026-02-15,2026-02-08,Central,Installation,T15,Low,Completed,95,No,4.6,352.71
+WO-108047,2026-02-13,2026-02-23,2026-02-21,Central,Preventive Maintenance,T14,Low,Completed,,No,3.8,75.32
+WO-108048,2026-02-19,2026-02-24,2026-02-24,Central,Repair,T13,Medium,Completed,,No,4.9,190.7
+WO-108049,2026-02-23,2026-02-28,2026-02-28,Central,Preventive Maintenance,T13,Medium,Completed,,No,2.2,90.43
+WO-108050,2026-02-27,2026-03-09,2026-03-05,South,Preventive Maintenance,T04,Low,Completed,85,No,0.9,51.69
+WO-108051,2026-02-13,2026-02-23,2026-02-21,West,Installation,T11,Low,Completed,79,No,6.3,144.45
+WO-108052,2026-02-20,2026-02-25,2026-02-25,Central,Repair,T13,Medium,Completed,,No,4.1,359.83
+WO-108053,2026-02-05,2026-02-10,2026-02-08,East,Installation,T07,Medium,Completed,80,No,5.7,544.89
+WO-108054,2026-02-13,2026-02-18,2026-02-15,Central ,Preventive Maintenance,T14,Medium,Completed,,No,2.0,116.79
+WO-108055,2026-02-11,2026-02-16,2026-02-16,South,Repair,T06,Medium,Completed,,No,2.2,141.09
+WO-108056,2026-02-05,2026-02-10,2026-02-06,East,Inspection,T08,Medium,Completed,86,No,0.6,58.37
+WO-108057,2026-02-28,2026-03-05,2026-03-01,North,Repair,T02,Medium,Completed,82,No,1.9,47.28
+WO-108058,2026-02-09,2026-02-19,2026-02-18,East,Repair,T09,Low,Completed,,No,4.1,157.36
+WO-108059,2026-02-25,2026-03-02,2026-03-05,North,Preventive Maintenance,T02,Medium,Completed,76,No,3.3,27.24
+WO-108060,2026-02-13,2026-02-18,2026-02-20,West,Installation,T11,Medium,Completed,,No,5.0,514.9
+WO-108061,2026-02-02,2026-02-12,2026-02-10,North,Installation,T01,Low,Completed,,No,4.2,108.68
+WO-108062,2026-02-08,2026-02-10,2026-02-08,South,Inspection,T05,High,Completed,,No,1.8,137.89
+WO-108063,2026-02-01,2026-02-06,2026-02-05,West,Installation,T12,Medium,Completed,,No,3.8,657.6
+WO-108064,2026-02-28,2026-03-10,2026-03-10,Central,Preventive Maintenance,T14,Low,Completed,,No,2.9,83.87
+WO-108065,2026-02-01,2026-02-11,2026-02-18,Central,Preventive Maintenance,T13,Low,Completed,,No,2.6,54.93
+WO-108066,2026-02-17,2026-02-22,2026-02-18,East,Repair ,T07,Medium,Completed,100,No,3.0,282.91
+WO-108067,2026-02-14,2026-02-16,2026-02-15,North,PREVENTIVE MAINTENANCE,T01,High,Completed,,Yes,2.2,115.3
+WO-108068,2026-02-27,2026-03-04,2026-03-02,South,Repair,T04,Medium,Completed,,No,4.2,198.75
+WO-108069,2026-02-27,2026-03-04,2026-03-05,Central,Repair,T13,Medium,Completed,,Yes,2.3,179.48
+WO-108070,2026-02-03,2026-02-08,2026-02-06,West,Repair,T12,Medium,Completed,96,No,3.5,125.51
+WO-108071,2026-02-07,2026-02-17,2026-02-09,South Region,Preventive Maintenance,T04,Low,Completed,84,No,2.5,141.46
+WO-108072,2026-02-08,2026-02-13,2026-02-13,North,Repair,T01,Medium,Completed,,No,3.6,77.35
+WO-108073,2026-02-09,2026-02-14,2026-02-13,South,Inspection,T06,Medium,Completed,,No,2.3,128.34
+WO-108074,2026-02-28,2026-03-05,2026-03-05,South,Repairs,T06,Medium,Completed,93,No,2.9,375.94
+WO-108075,2026-02-11,2026-02-16,2026-02-14,Eastern,Repair,T08,Medium,Completed,84,No,4.1,321.31
+WO-108076,2026-02-15,2026-02-20,2026-02-17,North,Preventive Maintenance,T03,Medium,Completed,,No,1.8,22.09
+WO-108077,2026-02-17,2026-02-19,2026-02-18,North,Installation,T03,High,Completed,,No,4.8,96.74
+WO-108078,2026-02-10,2026-02-15,2026-02-17,West,Repair,T10,Medium,Completed,,No,4.2,97.4
+WO-108079,2026-02-01,2026-02-06,2026-02-03,Central,Installation,T14,Medium,Completed,,No,4.2,535.38
+WO-108080,2026-02-12,2026-02-17,2026-02-14,East,INSTALLATION,T07,Medium,Completed,,No,4.2,159.25
+WO-108081,2026-02-09,2026-02-19,2026-02-21,East,PREVENTIVE MAINTENANCE,T08,Low,Completed,,No,1.6,25.16
+WO-108082,2026-02-20,2026-02-25,2026-03-01,North,Repair,T01,Medium,Completed,,No,2.9,351.07
+WO-108083,2026-02-02,2026-02-07,2026-02-09,South,INSTALLATION,T06,Medium,Completed,84,No,6.2,391.47
+WO-107881,2026-02-12,2026-02-17,2026-02-15,West,Inspection,T10,Medium,Completed,,No,2.5,42.16
+WO-108084,2026-02-07,2026-02-12,2026-02-11,East,Repair,T09,Medium,Completed,87,No,2.8,350.98
+WO-108085,2026-02-03,2026-02-08,2026-02-04,West,Installation,T12,Medium,Completed,91,No,5.3,340.38
+WO-108086,2026-02-18,2026-02-20,2026-02-18,East,Inspection,T08,High,Completed,85,No,1.3,98.28
+WO-108087,2026-02-12,2026-02-17,2026-02-13,West,Repair,T10,Medium,Completed,,No,4.1,37.96
+WO-108088,2026-02-20,2026-03-02,2026-03-02,West,Repair,T12,Low,Completed,91,No,5.5,186.17
+WO-108089,2026-02-14,2026-02-24,2026-02-21,South,Inspection,T04,Low,Completed,,No,1.9,56.25
+WO-108090,2026-02-02,2026-02-07,2026-02-03,South,Preventive Maintenance,T05,Medium,Completed,,Yes,3.1,124.86
+WO-108091,2026-02-17,2026-02-27,2026-02-24,North Region,Preventive Maintenance,T01,Low,Completed,,No,1.6,97.85
+WO-108092,2026-02-27,2026-03-04,2026-03-04,West,Repair,T10,Medium,Completed,,No,3.6,106.33
+WO-107788,2026-02-05,2026-02-10,2026-02-09,South,Inspection,T05,Medium,Completed,,No,1.2,102.31
+WO-108093,2026-02-17,2026-02-22,2026-02-24,North,Installation,T02,Medium,Completed,88,No,4.8,514.49
+WO-108094,2026-02-19,2026-02-24,2026-02-20,West,Preventive Maintenance,T12,Medium,Completed,88,No,2.3,136.12
+WO-108095,2026-02-09,2026-02-11,2026-02-12,East,Repair,T08,High,Completed,,No,2.8,300.62
+WO-108096,2026-02-03,2026-02-08,2026-02-08,West,Preventive Maintenance,T10,Medium,Completed,82,No,3.5,83.17
+WO-108097,2026-02-10,2026-02-15,2026-02-10,West,Preventive Maintenance,T11,Medium,Completed,85,No,2.8,20.19
+WO-108098,2026-02-11,2026-02-13,2026-02-13,West,Inspection,T10,High,Completed,84,No,1.8,10.06
+WO-108099,2026-02-23,2026-02-25,,South,Repair,T05,High,Cancelled,,,,
+WO-108100,2026-02-03,2026-02-05,2026-02-05,Central,Installation,T15,High,Completed,,No,5.1,165.5
+WO-108101,2026-02-28,2026-03-05,2026-03-02,Central,Repair,T13,Medium,Completed,,No,1.8,294.13
+WO-108102,2026-02-25,2026-02-27,2026-02-27,NORTH,Repair,,High,Completed,,No,4.1,43.42
+WO-108103,2026-02-13,2026-02-18,2026-02-16,West,Preventive Maintenance,T11,Medium,Completed,,No,1.9,17.5
+WO-108104,2026-02-21,2026-02-23,2026-02-21,South,Repair,T06,High,Completed,,No,4.9,152.84
+WO-108105,2026-02-05,2026-02-15,2026-02-13,South,Preventive Maintenance,T04,Low,Completed,,No,2.7,79.63
+WO-108106,2026-02-18,2026-02-28,2026-02-26,Central,Repair,T13,Low,Completed,,No,4.3,159.28
+WO-108107,2026-02-12,2026-02-22,2026-02-14,East ,Preventive Maintenance,T08,Low,Completed,,Yes,1.5,31.93
+WO-108108,2026-02-12,2026-02-17,2026-02-15,North,Inspection ,T02,Medium,Completed,98,No,2.4,102.62
+WO-108109,2026-02-11,2026-02-21,2026-02-22,WEST,Preventive Maintenance,T12,Low,Completed,,No,2.4,11.46
+WO-108110,2026-02-11,2026-02-16,2026-02-16,Central,Preventive Maintenance ,T15,Medium,Completed,,No,3.3,146.77
+WO-108111,2026-02-08,2026-02-13,2026-02-13,Central,Preventive Maintenance,T15,Medium,Completed,98,No,2.5,8.07
+WO-108112,2026-02-28,2026-03-05,2026-03-01,South,Repair,T05,Medium,Completed,,No,2.7,233.08
+WO-108113,2026-02-02,2026-02-04,2026-02-04,North,Repair,T02,High,Completed,,No,2.8,98.88
+WO-108114,2026-02-06,2026-02-11,2026-02-18,East,Installation,T09,Medium,Completed,,No,6.3,64.54
+WO-108115,2026-02-07,2026-02-09,2026-02-08,East,Preventive Maintenance,T09,High,Completed,,No,3.0,25.62
+WO-108116,2026-02-09,2026-02-19,2026-02-16,West,Repair,T10,Low,Completed,,No,4.0,336.12
+WO-108117,2026-02-03,2026-02-05,2026-02-04,South,Repair,T06,High,Completed,81,No,2.8,368.71
+WO-108118,2026-02-17,2026-02-22,2026-02-17,Eastern,Repair,T07,Medium,Completed,,Yes,2.0,79.54
+WO-108119,2026-02-10,2026-02-20,2026-02-27,North,Repair,T02,Low,Completed,88,No,4.6,195.47
+WO-108120,2026-02-24,2026-03-06,2026-03-02,EAST,Repair,T07,Low,Completed,,No,2.5,167.87
+WO-108121,2026-02-08,2026-02-13,2026-02-12,Eastern,Repair,T08,Medium,Completed,,No,3.4,238.99
+WO-108122,2026-02-20,2026-02-25,2026-02-21,West,Preventive Maintenance,T11,Medium,Completed,94,No,2.3,126.82
+WO-108123,2026-02-22,2026-03-04,2026-03-06,Central,Inspection,T14,Low,Completed,82,No,1.2,21.07
+WO-108124,2026-02-04,2026-02-14,2026-02-06,West,Repair,T11,Low,Completed,,No,4.0,95.99
+WO-108125,2026-02-26,2026-03-08,2026-03-08,West,Installation,T12,Low,Completed,91,No,4.6,456.39
+WO-108126,2026-02-02,2026-02-12,2026-02-13,South,Repair,T05,Low,Completed,76,No,3.6,243.7
+WO-108127,2026-02-26,2026-03-03,2026-03-02,North,Preventive Maintenance,T03,Medium,Completed,,No,2.2,29.72
+WO-108128,2026-02-18,2026-02-23,2026-02-22,North,Preventive Maintenance,T01,Medium,Completed,,No,2.3,74.91
+WO-108129,2026-02-27,2026-03-09,2026-03-02,Central,Installation,T15,Low,Completed,,No,6.4,854.98
+WO-108130,2026-02-11,2026-02-13,2026-02-13,East,Installation,T08,High,Completed,68,No,4.3,529.3
+WO-108131,2026-02-19,2026-02-24,2026-02-24,North,Inspektion,T01,Medium,Completed,,No,1.6,11.56
+WO-108132,2026-02-03,2026-02-08,2026-02-06,East,Preventive Maintenance,T08,Medium,Completed,,No,2.9,27.82
+WO-108133,2026-02-19,2026-02-24,2026-02-23,West,Repair,T10,Medium,Completed,80,No,4.6,225.42
+WO-108134,2026-02-16,2026-02-18,2026-02-16,West,Repair,T12,High,Completed,,No,4.2,180.23
+WO-108135,2026-02-23,2026-03-05,2026-02-28,West,Repair,T10,Low,Completed,95,No,3.6,392.95
+WO-108136,2026-02-16,2026-02-21,2026-02-16,North,Inspection,T03,Medium,Completed,,No,1.7,38.79
+WO-108137,2026-02-14,2026-02-24,2026-02-25,West,Repair,T12,Low,Completed,,No,3.2,140.96
+WO-108138,2026-02-10,2026-02-15,,North,Repair ,T03,Medium,Completed,,No,4.0,245.03
+WO-108139,2026-02-13,2026-02-18,2026-02-17,North,Repair,T01,Medium,Completed,,Yes,4.4,292.43
+WO-108140,2026-02-16,2026-02-21,2026-02-18,West,Installation ,T12,Medium,Completed,,No,4.6,199.29
+WO-108141,2026-02-22,2026-02-24,2026-02-24,East,Preventive Maintenance,T07,High,Completed,,No,2.5,23.88
+WO-108142,2026-02-20,2026-02-25,2026-02-20,East,Repair,T07,Medium,Completed,,No,1.0,69.94
+WO-108143,2026-02-12,2026-02-14,2026-02-17,South,Installation,T05,High,Completed,,No,3.7,553.19
+WO-108144,2026-02-13,2026-02-18,2026-02-14,West,INSPECTION,T10,Medium,Completed,87,No,1.5,92.09
+WO-108145,2026-02-09,2026-02-19,2026-02-16,Souht,Repair,T06,Low,Completed,,No,3.1,22.67
+WO-108146,2026-02-01,2026-02-06,,West,Preventive Maintenance,T10,Medium,Cancelled,,,,
+WO-108147,2026-02-13,2026-02-23,2026-02-18,NORTH,Preventive Maintenance,T01,Low,Completed,93,No,1.3,69.63
+WO-108148,2026-02-01,2026-02-06,2026-02-01,North,Repair,T03,Medium,Completed,98,No,3.0,87.23
+WO-108149,2026-02-15,2026-02-17,2026-02-16,East,Inspection,T09,High,Completed,,No,0.9,31.01
+WO-108150,2026-02-07,2026-02-17,2026-02-12,East,Inspection,T07,Low,Completed,,No,1.4,142.14
+WO-108151,2026-02-19,2026-02-24,2026-02-20,South,Installation,T05,Medium,Completed,,No,6.7,419.52
+WO-108152,2026-02-07,2026-02-17,2026-02-18,Central,Preventive Maintenance,T15,Low,Completed,89,Yes,2.2,8.27
+WO-108153,2026-02-05,2026-02-15,2026-02-14,East,Preventive Maintenance,T09,Low,Completed,81,No,2.3,21.6
+WO-108154,2026-02-09,2026-02-14,2026-02-16,South,Repair,T06,Medium,Completed,,No,2.1,370.85
+WO-108155,2026-02-06,2026-02-11,2026-02-06,East,Preventive Maintenance,T08,Medium,Completed,,No,0.6,50.21
+WO-108156,2026-02-09,2026-02-19,2026-02-19,West,Repair,T12,Low,Completed,,No,4.7,57.3
+WO-108157,2026-02-17,2026-02-19,2026-02-18,East,Repair,T07,High,Completed,,No,3.4,200.62
+WO-108158,2026-02-20,2026-02-22,2026-02-22,East,Preventive Maintenance,T08,High,Completed,,No,2.9,70.42
+WO-108159,2026-02-03,2026-02-08,2026-02-05,North,Installation,T02,Medium,Completed,,No,4.9,782.76
+WO-108160,2026-02-27,2026-03-01,2026-02-27,East,Repair,T08,High,Completed,84,No,2.8,339.69
+WO-108161,2026-02-09,2026-02-14,2026-02-10,East,Repairs,T09,Medium,Completed,,No,3.1,314.51
+WO-108162,2026-02-05,2026-02-10,2026-02-07,West,Installation,T11,Medium,Completed,,No,3.7,629.99
+WO-108163,2026-02-08,2026-02-13,2026-02-12,West,Repair,T11,Medium,Completed,,No,1.9,257.23
+WO-108164,2026-02-27,2026-03-04,2026-03-04,Central,Installation,T14,Medium,Completed,,No,4.4,44.9
+WO-108165,2026-02-25,2026-02-27,2026-02-26,South,Installation,T04,High,Completed,89,No,4.3,597.64
+WO-108166,2026-02-25,2026-03-02,2026-02-25,Central,Installation,T15,Medium,Completed,,Yes,7.6,469.22
+WO-108167,2026-02-27,2026-03-04,2026-03-04,West,Preventive Maintenance,T10,Medium,Completed,92,No,2.8,62.7
+WO-108168,2026-02-28,2026-03-10,2026-03-17,North,Preventive Maintenance,T03,Low,Completed,,No,1.8,65.57
+WO-108169,2026-02-03,2026-02-13,2026-02-08,East,Installation,T07,Low,Completed,,No,7.2,340.23
+WO-108170,2026-02-25,2026-03-07,2026-03-05,West,PREVENTIVE MAINTENANCE,T11,Low,Completed,,No,2.3,32.17
+WO-108171,2026-02-21,2026-02-26,2026-02-23,North,Inspektion,T03,Medium,Completed,82,No,1.5,59.66
+WO-108172,2026-02-03,2026-02-08,2026-02-03,South,Installation,T06,Medium,Completed,,No,5.3,404.26
+WO-108173,2026-02-03,2026-02-13,2026-02-04,East,Repair,T07,Low,Completed,,No,3.2,339.56
+WO-108174,2026-02-23,2026-02-28,2026-02-23,West,Repair,T12,Medium,Completed,82,No,5.0,210.23
+WO-108175,2026-02-24,2026-03-06,2026-02-25,South,Preventive Maintenance,T04,Low,Completed,,No,2.4,113.02
+WO-108176,2026-02-16,2026-02-26,2026-02-21,North,Repair,T02,Low,Completed,79,No,2.4,304.93
+WO-108177,2026-02-12,2026-02-14,2026-02-12,East,Preventive Maintenance,T07,High,Completed,,No,2.5,74.03
+WO-108178,2026-02-01,2026-02-06,2026-02-07,Central,Preventive Maintenance,T13,Medium,Completed,80,No,1.9,114.18
+WO-108179,2026-02-22,2026-03-04,2026-03-06,East,Repair,T07,Low,Completed,,No,4.2,159.02
+WO-108197,2026-02-12,2026-02-22,2026-02-16,Central,Installation,T14,Low,Completed,,No,5.2,781.59
+WO-108180,2026-02-11,2026-02-16,2026-02-12,South,Repair,T04,Medium,Completed,,No,2.1,315.08
+WO-108181,2026-02-02,2026-02-07,2026-02-06,East,Installation,T08,Medium,Completed,,No,5.8,542.12
+WO-108182,2026-02-04,2026-02-06,,West,Inspection,T11,High,Cancelled,,,,
+WO-108183,2026-02-25,2026-03-02,2026-02-26,South,Repair,T05,Medium,Completed,,No,1.8,207.83
+WO-108184,2026-02-16,2026-02-21,2026-02-16,North,Preventive Maintenance,T03,Medium,Completed,83,No,1.9,139.26
+WO-108185,2026-02-17,2026-02-22,,West,Repair,T10,Medium,Cancelled,,,,
+WO-108186,2026-02-24,2026-03-01,2026-03-02,South,Preventive Maintenance,T05,Medium,Completed,83,No,1.2,37.6
+WO-108187,2026-02-04,2026-02-14,2026-02-10,West,Preventive Maintenance,T11,Low,Completed,,No,2.2,111.21
+WO-108188,2026-02-28,2026-03-10,2026-03-01,WEST,Installation,T12,Low,Completed,,No,5.9,480.58
+WO-108189,2026-02-23,2026-03-05,2026-02-25,North,Repair,T01,Low,Completed,,No,3.5,68.99
+WO-108190,2026-02-04,2026-02-09,2026-02-06,Wset,Repiar,T10,Medium,Completed,82,No,3.0,336.64
+WO-108191,2026-02-14,2026-02-19,2026-02-20,South,Installation,T04,Medium,Completed,67,Yes,6.2,332.38
+WO-108192,2026-02-01,2026-02-11,2026-02-05,East,Repair,T08,Low,Completed,92,No,2.0,228.95
+WO-108193,2026-02-10,2026-02-20,2026-02-19,Central,Repair,T13,Low,Completed,85,Yes,2.5,98.61
+WO-108194,2026-02-04,2026-02-09,2026-02-08,East,Inspection,T09,Medium,Completed,,No,1.0,23.2
+WO-108195,2026-02-19,2026-02-24,2026-02-21,North,Preventive Maintenance,T01,Medium,Completed,,No,1.2,62.11
+WO-108196,2026-02-17,2026-02-19,2026-02-18,South,Installation,T06,High,Completed,,No,4.0,372.92
+WO-108197,2026-02-12,2026-02-22,2026-02-16,Central,Installation,T14,Low,Completed,,No,5.2,781.59
+WO-108198,2026-02-27,2026-03-04,2026-03-11,NORTH,Repair,T03,Medium,Completed,82,No,2.4,207.1
+WO-107820,2026-02-22,2026-02-27,2026-02-23,East,Installation,T09,Medium,Completed,95,No,2.4,250.5
+WO-108199,2026-02-25,2026-03-07,2026-03-03,West,Repair,T12,Low,Completed,93,No,3.4,212.07
+WO-108200,2026-02-04,2026-02-14,2026-02-15,West,Repair,T10,Low,Completed,,No,3.7,358.27
+WO-108201,2026-02-28,2026-03-10,2026-03-08,North,Repair,T02,Low,Completed,79,No,3.9,86.01
+WO-108202,2026-02-02,2026-02-04,2026-02-05,North Region,Repair,T02,High,Completed,,No,3.5,329.7
+WO-108203,2026-02-22,2026-03-04,2026-03-05,North ,Repair,T01,Low,Completed,,No,5.3,293.25
+WO-108204,2026-02-28,2026-03-05,2026-03-02,East,Repair,T08,Medium,Completed,,No,3.2,245.11
+WO-108205,2026-02-25,2026-02-27,2026-02-26,North,Preventive Maintenance,T01,High,Completed,,No,3.3,36.31
+WO-108206,2026-02-12,2026-02-22,2026-02-15,Centre,Repair,T15,Low,Completed,,No,3.0,178.45
+WO-108207,2026-02-16,2026-02-18,,Central,Repair,T13,High,Cancelled,,,,
+WO-108208,2026-02-01,2026-02-11,2026-02-08,Western,Repair,T10,Low,Completed,,Yes,3.7,294.98
+WO-108209,2026-02-26,2026-03-08,2026-02-27,Central,PREVENTIVE MAINTENANCE,T14,Low,Completed,,No,2.0,100.57
+WO-108210,2026-02-26,2026-03-03,2026-03-07,North,Preventive Maintenance,T02,Medium,Completed,94,No,3.1,130.1
+WO-108211,2026-02-09,2026-02-19,2026-02-10,South,Installation,T05,Low,Completed,91,No,4.8,123.57
+WO-108212,2026-02-04,2026-02-09,2026-02-12,North,Instalation,T03,Medium,Completed,100,No,4.8,266.07
+WO-108213,2026-02-25,2026-03-02,2026-02-28,South,Installation,T05,Medium,Completed,97,No,2.7,868.31
+WO-108214,2026-02-11,2026-02-16,2026-02-11,North,Installation,T03,Medium,Completed,88,No,6.7,169.65
+WO-108215,2026-02-03,2026-02-08,2026-02-08,South,Installation,T04,Medium,Completed,,No,4.7,161.33
+WO-108216,2026-02-14,2026-02-24,2026-02-25,North,Inspection,T03,Low,Completed,95,No,1.6,131.65
+WO-108217,2026-02-05,2026-02-07,2026-02-05,East,Repair,T09,High,Completed,94,No,3.5,218.17
+WO-108218,2026-02-22,2026-02-27,2026-02-28,West,Installation,T10,Medium,Completed,,No,4.4,241.26
+WO-108219,2026-02-07,2026-02-17,2026-02-14,South,Inspection,T06,Low,Completed,,No,1.2,95.46
+WO-108220,2026-02-06,2026-02-08,2026-02-07,North,Repair,T03,High,Completed,,No,3.8,231.18
+WO-108221,2026-02-02,2026-02-07,2026-02-08,East,Repair,T07,Medium,Completed,,No,3.7,58.67
+WO-108222,2026-02-25,2026-03-02,2026-03-01,Central,Installation,T13,Medium,Completed,,No,4.6,816.72
+WO-108223,2026-02-12,2026-02-17,2026-02-12,North,Repair,T02,Medium,Completed,,No,3.7,187.32
+WO-108224,2026-02-10,2026-02-15,2026-02-15,East,Preventive Maintenance,T09,Medium,Completed,,No,2.4,104.23
+WO-108225,2026-02-27,2026-03-04,,Central,Inspection,T14,Medium,Cancelled,,,,
+WO-108226,2026-02-16,2026-02-21,2026-02-18,South,Installation,T05,Medium,Completed,,No,4.0,789.6
+WO-108227,2026-02-28,2026-03-05,2026-03-03,South Region,Repair,T05,Medium,Completed,92,No,4.2,380.97
+WO-108228,2026-02-19,2026-02-24,2026-02-20,South,Repair,T06,Medium,Completed,999,No,4.6,353.76
+WO-108229,2026-02-25,2026-03-02,2026-03-01,South,Preventive Maintenance,T04,Medium,Completed,,No,2.2,131.71
+WO-108230,2026-02-05,2026-02-15,2026-02-06,Central,Preventive Maintenance,T13,Low,Completed,,No,2.3,115.47
+WO-108231,2026-02-11,2026-02-13,2026-02-11,Central,Repair,T14,High,Completed,78,No,3.6,93.56
+WO-108232,2026-02-09,2026-02-14,2026-02-12,West,Repair,T12,Medium,Completed,,No,3.4,106.15
+WO-108233,2026-02-20,2026-03-02,,West,Repair,T11,Low,Cancelled,,,,
+WO-108234,2026-02-16,2026-02-21,2026-02-23,South,Preventive Maintenance,T04,Medium,Completed,,No,2.6,60.79
+WO-108235,2026-02-25,2026-03-07,2026-03-03,East,Repair,T08,Low,Completed,84,No,3.7,69.62
+WO-108236,2026-02-22,2026-02-27,2026-02-26,South,Preventive Maintenance,T05,Medium,Completed,,No,3.8,133.82
+WO-108237,2026-02-14,2026-02-19,2026-02-15,East,Repair,T08,Medium,Completed,73,No,5.0,22.95
+WO-108238,2026-02-22,2026-02-27,2026-02-23,North,Installation,T01,Medium,Completed,,No,3.9,576.23
+WO-108239,2026-02-27,2026-03-04,2026-03-02,South,Installation,T05,Medium,Completed,,No,3.8,809.39
+WO-108240,2026-02-19,2026-02-24,2026-02-28,North,Installation,T03,Medium,Completed,96,No,3.2,230.76
+WO-108241,2026-02-27,2026-03-04,2026-03-03,North,Installation,T02,Medium,Completed,86,No,5.6,379.75
+WO-108242,2026-02-01,2026-02-03,2026-02-01,West,Repair,T12,High,Completed,,No,3.2,246.57
+WO-108243,2026-02-24,2026-03-06,2026-02-24,North,Repair,T01,Low,Completed,,No,3.7,214.67
+WO-108244,2026-02-01,2026-02-11,2026-02-03,NORTH,Repair,T01,Low,Completed,,No,1.7,347.98
+WO-108245,2026-02-28,2026-03-05,2026-03-04,East,Repair,T07,Medium,Completed,87,Yes,4.0,108.75
+WO-108246,2026-02-05,2026-02-10,2026-02-10,South,Preventive Maintenance,T06,Medium,Completed,,No,1.5,106.69
+WO-108247,2026-02-02,2026-02-12,2026-02-08,East,Inspection,T09,Low,Completed,87,No,1.8,44.59
+WO-108248,2026-02-26,2026-02-28,2026-02-27,CENTRAL,Repair,T14,High,Completed,,No,4.1,247.3
+WO-108249,2026-02-24,2026-03-06,2026-02-28,West,Repair,T10,Low,Completed,,No,1.9,69.91
+WO-108250,2026-02-24,2026-03-01,2026-02-24,Central,Repair ,T13,Medium,Completed,,No,3.7,107.41
+WO-108251,2026-02-19,2026-03-01,2026-02-24,Central,Inspection,T15,Low,Completed,83,No,1.8,59.5
+WO-108252,2026-02-16,2026-02-26,2026-02-26,Central,Preventive Maintenance,T15,Low,Completed,96,No,3.6,95.25
+WO-108253,2026-02-26,2026-02-28,2026-02-27,South,Repair,T04,High,Completed,91,No,3.7,97.3
+WO-108254,2026-02-05,2026-02-10,2026-02-12,South,Inspection ,T06,Medium,Completed,,No,1.9,38.41
+WO-108255,2026-02-15,2026-02-17,2026-02-16,South,Installation,T05,High,Completed,100,No,4.9,459.84
+WO-108256,2026-02-10,2026-02-20,2026-02-11,West,Inspection,T11,Low,Completed,77,No,0.8,53.79
+WO-108257,2026-02-19,2026-02-24,2026-02-22,North,Inspektion,T03,Medium,Completed,,No,1.4,72.61
+WO-108258,2026-02-04,2026-02-14,2026-02-04,North,Inspection,T01,Low,Completed,,No,2.5,33.08
+WO-108259,2026-02-26,2026-03-03,2026-02-26,North,Preventive Maintenance,T03,Medium,Completed,,No,1.6,34.78
+WO-108260,2026-02-26,2026-03-08,2026-02-28,East,Inspection,T09,Low,Completed,94,No,1.1,121.23
+WO-108261,2026-02-13,2026-02-18,2026-02-19,Central,Repair,T14,Medium,Completed,,No,3.6,50.6
+WO-108262,2026-02-12,2026-02-17,2026-02-15,South,Installation ,T06,Medium,Completed,,No,3.8,301.63
+WO-108263,2026-02-03,2026-02-08,2026-02-07,South,Installation,T05,Medium,Completed,,No,3.7,59.91
+WO-108264,2026-02-18,2026-02-20,2026-02-20,West,Preventive Maintenance,T11,High,Completed,,No,2.9,132.56
+WO-108265,2026-02-19,2026-02-24,2026-02-25,North,Installation,T03,Medium,Completed,94,Yes,4.7,540.32
+WO-108266,2026-02-23,2026-03-05,2026-03-01,Central,Repairs,T14,Low,Completed,96,No,3.6,135.23
+WO-108267,2026-02-14,2026-02-19,2026-02-14,Central,Repair ,T15,Medium,Completed,,No,3.5,231.49
+WO-108268,2026-02-05,2026-02-10,2026-02-07,North,Preventive Maintenance,T02,Medium,Completed,,No,1.3,119.55
+WO-108269,2026-02-19,2026-02-24,2026-02-19,South,Repair,T04,Medium,Completed,,No,2.2,227.43
+WO-108270,2026-02-16,2026-02-21,2026-02-19,South,Preventive Maintenance,T04,Medium,Completed,,No,2.6,52.44
+WO-108271,2026-02-09,2026-02-11,2026-02-18,East,Installation,T08,High,Completed,,No,6.2,711.59
+WO-108272,2026-02-06,2026-02-08,2026-02-08,North,Installation,T02,High,Completed,89,Yes,6.2,400.01
+WO-108273,2026-02-18,2026-02-23,2026-02-20,North,Repair,T03,Medium,Completed,,No,2.7,58.08
+WO-108274,2026-02-06,2026-02-08,2026-02-08,East,Repiar,T08,High,Completed,,No,4.4,367.6
+WO-108275,2026-02-13,2026-02-23,2026-02-13,Central,Instalation,T13,Low,Completed,,No,2.7,446.8
+WO-108276,2026-02-21,2026-02-26,2026-02-26,North,Preventive Maintenance,T01,Medium,Completed,,No,3.6,88.21
+WO-108277,2026-02-25,2026-03-02,2026-02-28,West,Repair,T12,Medium,Completed,,No,2.5,325.19
+WO-108278,2026-02-25,2026-03-02,2026-02-26,Central,Preventive Maintenance ,T15,Medium,Completed,,No,2.4,139.68
+WO-108279,2026-02-26,2026-03-08,2026-03-08,Eastern,Repair,T09,Low,Completed,,No,2.8,377.43
+WO-108280,2026-02-26,2026-03-03,2026-03-03,Central,Installation,T13,Medium,Completed,,No,2.8,61.3
+WO-108281,2026-02-25,2026-02-27,,South,Repair,T06,High,Cancelled,,,,
+WO-108282,2026-02-25,2026-03-02,2026-03-01,North,Repair,T01,Medium,Completed,,No,4.0,202.55
+WO-108283,2026-02-23,2026-02-28,2026-02-26,West,Preventive Maintenance,T11,Medium,Completed,,No,1.4,81.53
+WO-108284,2026-02-09,2026-02-14,2026-02-12,East,Preventive Maintenance,T09,Medium,Completed,,No,2.6,128.84
+WO-108285,2026-02-18,2026-02-23,2026-02-18,North,Preventive Maintenance,T02,Medium,Completed,,No,2.9,48.31
+WO-108286,2026-02-16,2026-02-18,2026-02-17,EAST,Repair,T08,High,Completed,,No,4.0,84.95
+WO-108287,2026-02-02,2026-02-07,2026-02-05,Central,Preventive Maintenance,T15,Medium,Completed,,No,3.6,36.76
+WO-108288,2026-02-03,2026-02-08,2026-02-03,East,Preventive Maintenance,T07,Medium,Completed,,No,2.4,44.61

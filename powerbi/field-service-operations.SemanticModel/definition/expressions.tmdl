@@ -1,0 +1,49 @@
+expression DataFolder = "C:\path\to\field-service-operations-powerbi\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 239b387f-bb8c-4d1f-94fd-61f9df0d9fea
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+
+expression RegionMap =
+		let
+		    Source = Csv.Document(File.Contents(DataFolder & "\mapping\region_map.csv"),
+		        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+		    Promoted
+	lineageTag: 36e507e8-2e94-4cf3-a211-8c78bd8c6044
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression ServiceTypeMap =
+		let
+		    Source = Csv.Document(File.Contents(DataFolder & "\mapping\service_type_map.csv"),
+		        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+		    Promoted
+	lineageTag: a42d57ca-abd2-472d-a794-aad499b03964
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression WorkOrders_Raw =
+		let
+		    Source = Folder.Files(DataFolder),
+		    OnlyWorkOrders = Table.SelectRows(Source, each Text.StartsWith([Name], "work_orders_") and [Extension] = ".csv"),
+		    Parsed = Table.AddColumn(OnlyWorkOrders, "Data", each Table.PromoteHeaders(
+		        Csv.Document([Content], [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		        [PromoteAllScalars = true])),
+		    Combined = Table.Combine(Parsed[Data])
+		in
+		    Combined
+	lineageTag: 7852e9af-af74-4492-a8af-e523d00fe0af
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,56 @@
+table Disputes
+	lineageTag: 1ff70bee-75fc-4140-bd9e-2c13704f26ca
+
+	column dispute_id
+		dataType: string
+		lineageTag: 833c0fc0-0e46-4706-8d56-c0ad930a7f3e
+		summarizeBy: none
+		sourceColumn: dispute_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column order_id
+		dataType: string
+		isHidden
+		lineageTag: 97a84ec8-4fbc-4546-901c-89ac7bb3c83f
+		summarizeBy: none
+		sourceColumn: order_id
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column raised_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: dff822ec-4be7-4adb-aa6b-ed1d15c682a9
+		summarizeBy: none
+		sourceColumn: raised_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column decision
+		dataType: string
+		lineageTag: 5783fff0-6f4d-4fd4-987f-601684ab8dd4
+		summarizeBy: none
+		sourceColumn: decision
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Disputes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\raw\disputes.csv"),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"raised_date", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

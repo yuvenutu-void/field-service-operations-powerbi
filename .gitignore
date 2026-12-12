@@ -1,0 +1,4 @@
+# Power BI local and cache files
+*.pbix
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

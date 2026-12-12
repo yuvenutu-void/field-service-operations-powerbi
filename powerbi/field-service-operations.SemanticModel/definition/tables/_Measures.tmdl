@@ -1,0 +1,92 @@
+table _Measures
+	lineageTag: 5e5fcbcd-c90c-4b4a-8194-6b62b56818a4
+
+	measure Orders = COUNTROWS ( WorkOrders )
+		formatString: 0
+		lineageTag: dddfd0b3-4b77-4a47-854f-b8743a8de549
+
+	measure 'Completed Orders' = CALCULATE ( [Orders], WorkOrders[status] = "Completed" )
+		formatString: 0
+		lineageTag: be40ebdd-03ed-4143-a175-15ed1e8fc35a
+
+	measure 'Measured Orders' = CALCULATE ( [Orders], NOT ISBLANK ( WorkOrders[is_on_time] ) )
+		formatString: 0
+		lineageTag: e55ea93f-93c2-4f0c-8323-1d78b0fde809
+
+	measure 'On-Time Orders' = CALCULATE ( [Orders], WorkOrders[is_on_time] = TRUE () )
+		formatString: 0
+		lineageTag: f0479ff8-3522-4a6e-a5da-6197d398ebf6
+
+	measure 'On-Time %' = DIVIDE ( [On-Time Orders], [Measured Orders] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 3340155c-5e13-49f3-85a3-ba374ce1c44e
+
+	measure 'On-Time % Prev Month' = CALCULATE ( [On-Time %], DATEADD ( 'Date'[Date], -1, MONTH ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: a4bca3ba-9988-4c96-aa04-1bf8e370222e
+
+	measure 'On-Time % Change (pts)' =
+			
+			VAR PrevMonth = [On-Time % Prev Month]
+			RETURN IF ( NOT ISBLANK ( PrevMonth ), [On-Time %] - PrevMonth )
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 77530f16-6b31-4b5a-b358-656899286d37
+
+		annotation PBI_FormatHint = {"isCustom":true}
+
+	measure 'On-Time % Rolling 3M' =
+			
+			CALCULATE ( [On-Time %], DATESINPERIOD ( 'Date'[Date], MAX ( 'Date'[Date] ), -3, MONTH ) )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 090d5c76-43af-4bcd-853d-95a4b85331b3
+
+	measure 'Avg QC Score' = AVERAGE ( WorkOrders[qc_score] )
+		lineageTag: b4bee1a7-df4e-43a7-9b37-87c5cbb735ee
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Rework Orders' = CALCULATE ( [Completed Orders], WorkOrders[rework_flag] = "Yes" )
+		formatString: 0
+		lineageTag: 5ead8d0f-c6e2-44ad-a0c4-cad103adbd98
+
+	measure 'Rework %' = DIVIDE ( [Rework Orders], [Completed Orders] )
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 7cf6af6d-559f-415e-b185-e947a3fbc39f
+
+	measure Disputes = COUNTROWS ( Disputes )
+		formatString: 0
+		lineageTag: 788ad611-d3a3-47ae-8908-43f5822d1346
+
+	measure 'Weighted Acceptance %' =
+			
+			DIVIDE (
+			    SUMX ( Disputes, SWITCH ( Disputes[decision], "Accepted", 1, "Partially Accepted", 0.5, 0 ) ),
+			    [Disputes]
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: c9544675-8c0f-4025-a80d-dda406511015
+
+	measure 'Raw Rows' = SUM ( RawRowCount[raw_rows] )
+		formatString: 0
+		lineageTag: 6af66176-d418-4279-8a81-90d8bcff64f3
+
+	measure 'Duplicate Rows Removed' = [Raw Rows] - CALCULATE ( [Orders], REMOVEFILTERS () )
+		formatString: 0
+		lineageTag: bff62809-b0e5-4b89-87d5-febf518aee64
+
+	measure 'Rows With Issues' = CALCULATE ( [Orders], NOT ISBLANK ( WorkOrders[quality_issue] ) )
+		formatString: 0
+		lineageTag: 2fc1aa1a-4d98-44d7-9290-cbcfddf0b88b
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

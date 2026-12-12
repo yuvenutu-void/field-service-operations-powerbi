@@ -1,0 +1,50 @@
+table DimPriority
+	lineageTag: 0fdb1c30-f331-4ea9-8523-7e9e99f3f2d2
+
+	column priority
+		dataType: string
+		lineageTag: eed906ca-9d22-4700-a773-c9d564cf4bf7
+		summarizeBy: none
+		sourceColumn: priority
+		sortByColumn: sort_order
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column target_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 969f7b22-7170-44a3-a54c-b4a0ef8b1901
+		summarizeBy: none
+		sourceColumn: target_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cab2069f-9c59-4f66-bdff-663b7013ca32
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimPriority = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\mapping\priorities.csv"),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"target_days", Int64.Type}, {"sort_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

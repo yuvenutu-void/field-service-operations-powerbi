@@ -1,0 +1,23 @@
+table DimRegion
+	lineageTag: 115f0f42-6b4b-4cad-b156-a99326ce0a8f
+
+	column region
+		dataType: string
+		lineageTag: 25522921-f38d-493a-a664-9803dc7d92e3
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimRegion = m
+		mode: import
+		source =
+				let
+				    Source = Table.Distinct(Table.SelectColumns(RegionMap, {"region"}))
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

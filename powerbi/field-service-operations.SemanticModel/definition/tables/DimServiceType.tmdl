@@ -1,0 +1,23 @@
+table DimServiceType
+	lineageTag: 9210b8a0-dcb1-4056-bb9d-fc5b8fe346c4
+
+	column service_type
+		dataType: string
+		lineageTag: 1595c377-cb3c-421f-966a-8e6d897c07b6
+		summarizeBy: none
+		sourceColumn: service_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimServiceType = m
+		mode: import
+		source =
+				let
+				    Source = Table.Distinct(Table.SelectColumns(ServiceTypeMap, {"service_type"}))
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

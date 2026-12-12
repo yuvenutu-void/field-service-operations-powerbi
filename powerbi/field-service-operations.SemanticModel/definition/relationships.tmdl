@@ -1,0 +1,24 @@
+relationship AutoDetected_1eda1658-ff63-42e8-b876-0a65cac20db0
+	fromColumn: Disputes.order_id
+	toColumn: WorkOrders.order_id
+
+relationship AutoDetected_fc483753-7f64-44e4-ae6d-fbfd2d45cc8c
+	fromColumn: WorkOrders.region
+	toColumn: DimRegion.region
+
+relationship AutoDetected_8642b496-a833-4141-9ae8-441aa213a51e
+	fromColumn: WorkOrders.team_code
+	toColumn: DimTeam.team_code
+
+relationship AutoDetected_41402647-c899-4fdd-b060-8a60cadcbe6d
+	fromColumn: WorkOrders.priority
+	toColumn: DimPriority.priority
+
+relationship AutoDetected_8fdd07f5-970b-44ca-9aa0-2d4910b01d2f
+	fromColumn: WorkOrders.service_type
+	toColumn: DimServiceType.service_type
+
+relationship bebda2b4-5aa6-b207-1a18-b60b46a48001
+	fromColumn: WorkOrders.created_date
+	toColumn: Date.Date
+

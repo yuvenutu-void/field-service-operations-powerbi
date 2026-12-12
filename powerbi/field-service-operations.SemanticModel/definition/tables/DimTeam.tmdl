@@ -1,0 +1,43 @@
+table DimTeam
+	lineageTag: f003f768-fcdc-4964-a5cd-f01b41278dc9
+
+	column team_code
+		dataType: string
+		lineageTag: 8cdb343f-8fc2-434c-a268-fdba9097c065
+		summarizeBy: none
+		sourceColumn: team_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column team_name
+		dataType: string
+		lineageTag: 9f185d0b-f071-4504-9260-0d43378800cb
+		summarizeBy: none
+		sourceColumn: team_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_region
+		dataType: string
+		lineageTag: fa5f33d0-5c1b-4716-aae2-b60c67805de7
+		summarizeBy: none
+		sourceColumn: home_region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimTeam = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "\mapping\teams.csv"),
+				        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    WithUnassigned = Table.Combine({Promoted,
+				        #table({"team_code", "team_name", "home_region"}, {{"Unassigned", "Unassigned", "Unknown"}})})
+				in
+				    WithUnassigned
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
